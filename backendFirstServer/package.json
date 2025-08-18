@@ -2,11 +2,13 @@
   "name": "senaicodes",
   "version": "1.0.0",
   "main": "server.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
   },
-  "keywords": ["Senai", "TI", "DS", "JavaScript", "Json", "nodemon", "express", "npm", "Backend", "Server", "localhost"],
-  "author": "nath",
+  "keywords": ["Senai", "TI", "DS", "JavaScript", "Json", "nodemon", "express", "npm", "Backend", "Server", "localhost", "NodeJS"],
+  "author": "Nath",
   "license": "MIT",
   "description": "Atividade no mundo de Harry Potter para criar um servidor Node.js com Express para exibir uma lista de bruxos",
   "dependencies": {
